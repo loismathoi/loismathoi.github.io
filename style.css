@@ -99,3 +99,31 @@ nav a {
   align-items: center;
   gap: .5em;
 }
+
+.projects li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .25rem 1rem;
+  padding-block: 1rem;
+  border-block-start: 1px solid var(--rule);
+}
+
+.projects h3,
+.projects p {
+  margin: 0;
+}
+
+.projects h3 {
+  font-size: 1.1rem;
+}
+
+.projects .meta {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.projects p:not(.meta) {
+  flex-basis: 100%;
+}
