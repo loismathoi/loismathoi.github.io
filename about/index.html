@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:,">
+<title>About - Lois Mathoi</title>
+<meta name="description" content="Interests and projects of Lois Mathoi: prehospital diagnostics, electrical impedance tomography, robotics and machine learning.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.lmathoi.at/about/">
+<meta property="og:title" content="About - Lois Mathoi">
+<meta property="og:description" content="Interests and projects of Lois Mathoi: prehospital diagnostics, electrical impedance tomography, robotics and machine learning.">
+</head>
+<body>
+<header>
+<nav>
+  <a href="/">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M3 11l9-8 9 8"/>
+      <path d="M5 10v11h14V10"/>
+    </svg>
+    Home
+  </a>
+  <a href="mailto:lois@lmathoi.at">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <path d="M2 7l10 7 10-7"/>
+    </svg>
+    Email
+  </a>
+  <a href="https://github.com/loismathoi" rel="me">
+    <span class="icon brand" aria-hidden="true"></span>
+    GitHub
+  </a>
+</nav>
+</header>
+
+<main>
+  <h1>About</h1>
+
+  <section aria-labelledby="interests">
+    <h2 id="interests">Interests</h2>
+    <p>Prehospital and extreme medicine diagnostic devices, homelabbing, propulsion/spaceflight.</p>
+    <p>I'm currently exploring how bleeds and clots could be detected before a patient reaches the hospital.
+       My long-term goal, in research and further education, is a point-of-care device that detects
+       ischemic/hemorrhagic stroke and traumatic brain bleeding out-of-hospital. This could get patients to the
+       right hospital sooner, or for example allow thrombolysis in the field for ischemic stroke.
+       I want to explore technology that could do for stroke and trauma detection what the Butterfly iQ did for
+       ultrasound: make it fit in a pocket.</p>
+    <p>This led me to Electrical Impedance Tomography (EIT), which I am currently exploring with my EIT
+       phantom project and CALVA, the PCB I designed to run its measurements. Another
+       technology of interest is near-infrared spectroscopy (NIRS), which MedUni Vienna and Berufsrettung
+       Wien (MA 70), the city's ambulance service, have already
+       <a href="https://pubmed.ncbi.nlm.nih.gov/40800008/">used to measure brain oxygenation during CPR</a>.</p>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <ul class="projects">
+      <li>
+        <h3><a href="https://github.com/loismathoi/eit-phantom">EIT skull phantom</a></h3>
+        <p class="meta">2026, in progress</p>
+        <p>16-electrode electrical impedance tomography system with a 3D-printed head phantom. The PCB is
+           built, the phantom is still being designed.</p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/loismathoi/ftsync">ftsync</a></h3>
+        <p class="meta">2026, in progress</p>
+        <p>Launcher for the YouTube client FreeTube that syncs subscriptions, playlists and watch history
+           between devices.</p>
+      </li>
+      <li>
+        <h3>Stochastics and ML</h3>
+        <p class="meta">ETH Zurich, spring semester 2026</p>
+        <p>Two computer vision projects, scored on Kaggle's public test set. The first estimated the distance to
+           the closest obstacle from the camera images of ANYmal, a four-legged robot. It was off by 12.6 cm on
+           average, between the course's pass mark (18 cm) and top-grade mark (8 cm).</p>
+        <p>The second marked every pixel belonging to an ETH mug in photos, using a neural network trained from
+           scratch. It reached a mean overlap (IoU) of 0.93 out of 1 with the true mug outlines, above
+           the top-grade mark of 0.90.</p>
+      </li>
+      <li>
+        <h3>Innovation Project</h3>
+        <p class="meta">ETH Zurich, autumn semester 2025</p>
+        <p>Third semester course in Mechanical Engineering BSc: A robot follows a line and completes tasks at
+          certain positions, built in a team of 5. I was responsible for the mechatronics, mainly the
+          control system and the software for all subsystems.</p>
+        <p>Starting from the course's basic line-following code for the Arduino, I added PID control and the
+          sequences for planting onions, harvesting and unloading fruit. I also added a gyroscope, which wasn't
+          part of the course kit, so the robot could turn by a set angle. Its library didn't work, so I
+          wrote a small driver that reads the sensor directly over I2C. Early on, I built a basic web interface for
+          telemetry and commands, later replaced by the course's own version.</p>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <small>&copy; 2026 Lois Mathoi</small>
+</footer>
+
+</body>
+</html>
